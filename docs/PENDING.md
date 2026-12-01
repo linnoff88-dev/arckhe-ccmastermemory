@@ -81,12 +81,12 @@
 - **Cor-tema por trilha:** 6 cores (emerald, blue, purple, amber, teal, rose)
 - **TêÂ³picos de conteêÂºdo:** 216 têÂ³picos expansêÂ­veis + 216 seêÂ§êÂµes em mêÂ³dulos = 432 unidades didêÂ¡ticas
 - **Labs executêÂ¡veis:** 6 pacotes com cêÂ³digo funcional
-- **Commits no GitHub:** https://github.com/linnoff88-dev/ccmastermemory
+- **Commits no GitHub:** https://github.com/linnoff88-dev/arckhe-ccmastermemory
 
 ## Como usar (para alunos)
 
 ```bash
-git clone https://github.com/linnoff88-dev/ccmastermemory.git
+git clone https://github.com/linnoff88-dev/arckhe-ccmastermemory.git
 cd ccmastermemory
 xdg-open index.html   # Linux
 open index.html       # macOS
