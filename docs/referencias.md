@@ -37,7 +37,7 @@ Consulte cada um para ver abordagens alternativas. Este curso êÂ© complemen
 - Progressive disclosure (UX) ê¢â¬â princêÂ­pio aplicado ao carregamento de memêÂ³ria.
 - Attention is all you need (Vaswani et al., 2017) ê¢â¬â por que LLMs sêÂ£o stateless.
 
-## Recursos ARCKHê AI
+## Recursos ARCKHÉ AI
 
-- Site: https://ARCKHê AI
+- Site: https://ARCKHÉ AI
 - Outros cursos: formato idêÂªntico, trilhas temêÂ¡ticas em HTML + Tailwind.

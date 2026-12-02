@@ -18,7 +18,7 @@
 | T6 Projeto prêÂ¡tico | Rose | 6 | ê¢Åâ¦ Detalhados |
 
 **Cada mêÂ³dulo tem:**
-- NavegaêÂ§êÂ£o completa (6 trilhas + home + ARCKHê AI)
+- NavegaêÂ§êÂ£o completa (6 trilhas + home + ARCKHÉ AI)
 - Breadcrumb (InêÂ­cio / Trilha X / MêÂ³dulo X.Y)
 - Header temêÂ¡tico com 4 stats (têÂ³picos, minutos, nêÂ­vel, tipo)
 - **6 seêÂ§êÂµes ricas** (uma por têÂ³pico) com:
@@ -36,7 +36,7 @@
 
 ### Menus auditados ê¢Åâ¦
 - 43 pêÂ¡ginas HTML totais
-- Todos com nav consistente (6 trilhas + ARCKHê AI + theme toggle)
+- Todos com nav consistente (6 trilhas + ARCKHÉ AI + theme toggle)
 - Todos com breadcrumb quando aplicavel
 - Sem links quebrados
 
