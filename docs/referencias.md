@@ -1,43 +1,43 @@
-# ReferêÂªncias
+# Referências
 
-## Material-fonte primêÂ¡rio
+## Material-fonte primário
 
-- **VêÂ­deo YouTube:** [Master ALL 7 Levels of Claude Code Memory](https://www.youtube.com/watch?v=OMkdlwZxSt8)
-- **Skill Memory Architect:** documento-base que inspirou a estrutura do curso (disponêÂ­vel em `skills/memory-architect/` quando empacotada).
+- **Vídeo YouTube:** [Master ALL 7 Levels of Claude Code Memory](https://www.youtube.com/watch?v=OMkdlwZxSt8)
+- **Skill Memory Architect:** documento-base que inspirou a estrutura do curso (disponível em `skills/memory-architect/` quando empacotada).
 
-## DocumentaêÂ§êÂ£o oficial Claude Code
+## Documentação oficial Claude Code
 
-- DocumentaêÂ§êÂ£o geral: https://docs.claude.com/en/docs/claude-code
+- Documentação geral: https://docs.claude.com/en/docs/claude-code
 - Hooks (guia oficial): https://docs.claude.com/en/docs/claude-code/hooks
 - Skills: https://docs.claude.com/en/docs/claude-code/skills
 - Settings: https://docs.claude.com/en/docs/claude-code/settings
 
-## RepositêÂ³rios citados no vêÂ­deo
+## Repositórios citados no vídeo
 
-- **Mem Palace** ê¢â¬â sistema de memêÂ³ria com ChromaDB e salience scoring
-- **Claudsidian** ê¢â¬â integraêÂ§êÂ£o Obsidian + Claude Code (markdown puro)
-- **Mem Zero** ê¢â¬â camada de memêÂ³ria vetorial modular
+- **Mem Palace** — sistema de memória com ChromaDB e salience scoring
+- **Claudsidian** — integração Obsidian + Claude Code (markdown puro)
+- **Mem Zero** — camada de memória vetorial modular
 
-Consulte cada um para ver abordagens alternativas. Este curso êÂ© complementar, nêÂ£o substituto.
+Consulte cada um para ver abordagens alternativas. Este curso é complementar, não substituto.
 
 ## Backends usados no curso
 
-- **sqlite-vec:** https://github.com/asg017/sqlite-vec ê¢â¬â extensêÂ£o de vetor para SQLite
-- **fastembed:** https://github.com/qdrant/fastembed ê¢â¬â embeddings locais
+- **sqlite-vec:** https://github.com/asg017/sqlite-vec — extensão de vetor para SQLite
+- **fastembed:** https://github.com/qdrant/fastembed — embeddings locais
 - **Obsidian CLI:** recurso nativo do Obsidian para operar o vault via linha de comando
 
 ## LLMs auxiliares
 
-- **Gemini Flash:** usado no lab `gemini-summary` para resumir sessêÂµes no SessionEnd.
+- **Gemini Flash:** usado no lab `gemini-summary` para resumir sessões no SessionEnd.
   Requer `GEMINI_API_KEY`. Alternativas: GPT-4o-mini, Claude Haiku, DeepSeek.
 
 ## Leitura complementar
 
-- Ebbinghaus forgetting curve (memêÂ³ria humana) ê¢â¬â base teêÂ³rica do decay.
-- Progressive disclosure (UX) ê¢â¬â princêÂ­pio aplicado ao carregamento de memêÂ³ria.
-- Attention is all you need (Vaswani et al., 2017) ê¢â¬â por que LLMs sêÂ£o stateless.
+- Ebbinghaus forgetting curve (memória humana) — base teórica do decay.
+- Progressive disclosure (UX) — princípio aplicado ao carregamento de memória.
+- Attention is all you need (Vaswani et al., 2017) — por que LLMs são stateless.
 
 ## Recursos ARCKHÉ AI
 
 - Site: https://ARCKHÉ AI
-- Outros cursos: formato idêÂªntico, trilhas temêÂ¡ticas em HTML + Tailwind.
+- Outros cursos: formato idêntico, trilhas temáticas em HTML + Tailwind.

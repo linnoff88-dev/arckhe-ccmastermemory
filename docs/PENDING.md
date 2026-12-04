@@ -1,86 +1,86 @@
-# Status do curso ê¢â¬â CONCLUIDO ê¢Åâ¦
+# Status do curso — CONCLUIDO ✅
 
 ## Curso completo
 
 ### Landing e README
-- `index.html` ê¢â¬â landing com hero, grande ideia (CLAUDE.md vs hooks), 6 cards de trilha, metodologia
-- `README.md` ê¢â¬â visêÂ£o geral, estrutura, como usar, prêÂ©-requisitos
+- `index.html` — landing com hero, grande ideia (CLAUDE.md vs hooks), 6 cards de trilha, metodologia
+- `README.md` — visão geral, estrutura, como usar, pré-requisitos
 
-### Todas as 6 trilhas êâ 6 mêÂ³dulos = 36 mêÂ³dulos ricos ê¢Åâ¦
+### Todas as 6 trilhas × 6 módulos = 36 módulos ricos ✅
 
-| Trilha | Cor | MêÂ³dulos | Status |
+| Trilha | Cor | Módulos | Status |
 |--------|-----|---------|--------|
-| T1 Por que memêÂ³ria importa | Emerald | 6 | ê¢Åâ¦ Detalhados |
-| T2 Os 7 nêÂ­veis | Blue | 6 | ê¢Åâ¦ Detalhados |
-| T3 Anatomia dos 18 hooks | Purple | 6 | ê¢Åâ¦ Detalhados |
-| T4 Os 3 hooks crêÂ­ticos | Amber | 6 | ê¢Åâ¦ Detalhados (CORE) |
-| T5 Arquitetura e backends | Teal | 6 | ê¢Åâ¦ Detalhados |
-| T6 Projeto prêÂ¡tico | Rose | 6 | ê¢Åâ¦ Detalhados |
+| T1 Por que memória importa | Emerald | 6 | ✅ Detalhados |
+| T2 Os 7 níveis | Blue | 6 | ✅ Detalhados |
+| T3 Anatomia dos 18 hooks | Purple | 6 | ✅ Detalhados |
+| T4 Os 3 hooks críticos | Amber | 6 | ✅ Detalhados (CORE) |
+| T5 Arquitetura e backends | Teal | 6 | ✅ Detalhados |
+| T6 Projeto prático | Rose | 6 | ✅ Detalhados |
 
-**Cada mêÂ³dulo tem:**
-- NavegaêÂ§êÂ£o completa (6 trilhas + home + ARCKHÉ AI)
-- Breadcrumb (InêÂ­cio / Trilha X / MêÂ³dulo X.Y)
-- Header temêÂ¡tico com 4 stats (têÂ³picos, minutos, nêÂ­vel, tipo)
-- **6 seêÂ§êÂµes ricas** (uma por têÂ³pico) com:
-  - êÂcone em cêÂ­rculo grande numerado
-  - ParêÂ¡grafo introdutêÂ³rio
+**Cada módulo tem:**
+- Navegação completa (6 trilhas + home + ARCKHÉ AI)
+- Breadcrumb (Início / Trilha X / Módulo X.Y)
+- Header temático com 4 stats (tópicos, minutos, nível, tipo)
+- **6 seções ricas** (uma por tópico) com:
+  - Ícone em círculo grande numerado
+  - Parágrafo introdutório
   - Boxes: conceito (gradient), stats (blue), grid fazer/evitar (emerald/red), timeline, ASCII diagrams, dicas (primary/yellow), alertas (red)
 - Resumo final com checklist de 3-4 pontos
-- NavegaêÂ§êÂ£o prev/next
+- Navegação prev/next
 
-**Cada êÂ­ndice de trilha tem:**
-- 6 mêÂ³dulos êâ 6 têÂ³picos êâ 3 seêÂ§êÂµes (O que êÂ© / Por que / Conceitos-chave) = **108 blocos de conteêÂºdo**
-- TêÂ³picos expansêÂ­veis com accordion
-- Modais com iframe para preview rêÂ¡pido
-- BotêÂ£o "Ver Completo" para a pêÂ¡gina cheia do mêÂ³dulo
+**Cada índice de trilha tem:**
+- 6 módulos × 6 tópicos × 3 seções (O que é / Por que / Conceitos-chave) = **108 blocos de conteúdo**
+- Tópicos expansíveis com accordion
+- Modais com iframe para preview rápido
+- Botão "Ver Completo" para a página cheia do módulo
 
-### Menus auditados ê¢Åâ¦
-- 43 pêÂ¡ginas HTML totais
+### Menus auditados ✅
+- 43 páginas HTML totais
 - Todos com nav consistente (6 trilhas + ARCKHÉ AI + theme toggle)
 - Todos com breadcrumb quando aplicavel
 - Sem links quebrados
 
-### Labs (cêÂ³digo executêÂ¡vel)
-- `labs/palavra-codigo/` ê¢â¬â experimento A/B CLAUDE.md vs hook + settings.json + hook.sh
-- `labs/prime-md/` ê¢â¬â template de identidade
-- `labs/context-md/` ê¢â¬â template de contexto crêÂ­tico
-- `labs/promote-py/promote.py` ê¢â¬â detector 3-strikes funcional
-- `labs/decay-py/decay.py` ê¢â¬â decay com salience scoring funcional
-- `labs/gemini-summary/summarize_session.py` ê¢â¬â SessionEnd + Gemini Flash funcional
+### Labs (código executável)
+- `labs/palavra-codigo/` — experimento A/B CLAUDE.md vs hook + settings.json + hook.sh
+- `labs/prime-md/` — template de identidade
+- `labs/context-md/` — template de contexto crítico
+- `labs/promote-py/promote.py` — detector 3-strikes funcional
+- `labs/decay-py/decay.py` — decay com salience scoring funcional
+- `labs/gemini-summary/summarize_session.py` — SessionEnd + Gemini Flash funcional
 
-### Exemplos de configuraêÂ§êÂ£o
-- `exemplos-hooks/completo-final.json` ê¢â¬â settings.json completo com os 4 hooks
+### Exemplos de configuração
+- `exemplos-hooks/completo-final.json` — settings.json completo com os 4 hooks
 
-### DocumentaêÂ§êÂ£o
+### Documentação
 - `README.md` do repo
-- `docs/PENDING.md` ê¢â¬â este arquivo (status)
-- `docs/referencias.md` ê¢â¬â links ao material-fonte
+- `docs/PENDING.md` — este arquivo (status)
+- `docs/referencias.md` — links ao material-fonte
 
 ---
 
-## PrêÂ³ximos passos opcionais (melhorias, nêÂ£o bloqueios)
+## Próximos passos opcionais (melhorias, não bloqueios)
 
 ### Skill empacotada
-- `skills/memory-architect/` ê¢â¬â versêÂ£o adaptada do `memorydesigner.md` original, empacotada como skill Claude Code instalêÂ¡vel. (Funcional como markdown, falta packaging formal)
+- `skills/memory-architect/` — versão adaptada do `memorydesigner.md` original, empacotada como skill Claude Code instalável. (Funcional como markdown, falta packaging formal)
 
-### DocumentaêÂ§êÂ£o adicional
-- `docs/glossario.md` ê¢â¬â termos têÂ©cnicos usados no curso
-- `docs/roadmap.md` ê¢â¬â releases futuros planejados
+### Documentação adicional
+- `docs/glossario.md` — termos técnicos usados no curso
+- `docs/roadmap.md` — releases futuros planejados
 
 ### Melhorias visuais
-- SVGs ilustrativos nos mêÂ³dulos-chave (atualmente usa ASCII art)
-- VêÂ­deos curtos embeddados
+- SVGs ilustrativos nos módulos-chave (atualmente usa ASCII art)
+- Vídeos curtos embeddados
 - Dark/light transition animada
 
 ---
 
-## EstatêÂ­sticas finais
+## Estatísticas finais
 
-- **PêÂ¡ginas HTML:** 43 (1 landing + 6 trilha indexes + 36 mêÂ³dulos)
-- **Tamanho total:** ~1.1 MB de conteêÂºdo
+- **Páginas HTML:** 43 (1 landing + 6 trilha indexes + 36 módulos)
+- **Tamanho total:** ~1.1 MB de conteúdo
 - **Cor-tema por trilha:** 6 cores (emerald, blue, purple, amber, teal, rose)
-- **TêÂ³picos de conteêÂºdo:** 216 têÂ³picos expansêÂ­veis + 216 seêÂ§êÂµes em mêÂ³dulos = 432 unidades didêÂ¡ticas
-- **Labs executêÂ¡veis:** 6 pacotes com cêÂ³digo funcional
+- **Tópicos de conteúdo:** 216 tópicos expansíveis + 216 seções em módulos = 432 unidades didáticas
+- **Labs executáveis:** 6 pacotes com código funcional
 - **Commits no GitHub:** https://github.com/linnoff88-dev/arckhe-ccmastermemory
 
 ## Como usar (para alunos)
@@ -92,4 +92,4 @@ xdg-open index.html   # Linux
 open index.html       # macOS
 ```
 
-Zero build, zero dependêÂªncias ê¢â¬â HTML + Tailwind CDN.
+Zero build, zero dependências — HTML + Tailwind CDN.
